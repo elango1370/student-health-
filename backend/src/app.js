@@ -25,7 +25,11 @@ app.use(
         'style-src': ["'self'", 'https://fonts.googleapis.com'],
         'font-src': ["'self'", 'https://fonts.gstatic.com'],
         'img-src': ["'self'", 'data:'],
-        'connect-src': ["'self'", 'https://challenges.cloudflare.com'],
+        'connect-src': [
+  "'self'",
+  'https://challenges.cloudflare.com',
+  'https://student-health-rj8t.onrender.com'
+],
         'frame-ancestors': ["'none'"],
       },
     },
